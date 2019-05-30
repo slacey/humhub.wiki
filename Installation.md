@@ -82,7 +82,7 @@ The Mentors group *MUST* be called `Mentors` for the Evoke modules to properly l
 5. Make sure new players have to read the novel content & complete the survey (setting in admin)
 6. Add reference documents to library (how-to, evokation template, etc.)
 
-##8. References for Troubleshooting
+## 8. References for Troubleshooting
 1. A helpful site for installing GIT on an AWS instance: http://devoncmather.com/setting-aws-ec2-instance-lamp-git/
 2. A good tutorial on starting humhub install: http://linuxpitstop.com/install-humhub-on-ubuntu-15-04/
 3. Alternative humhub installation notes: https://www.phoenixpeca.xyz/how-to-install-humhub-on-ubuntu-16-04-in-digitalocean/
