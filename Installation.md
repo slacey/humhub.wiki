@@ -81,3 +81,15 @@ The Mentors group *MUST* be called `Mentors` for the Evoke modules to properly l
 4. Update hard-coded content. Some content is hard-coded: update email file, messages during onboarding, and survey success text.
 5. Make sure new players have to read the novel content & complete the survey (setting in admin)
 6. Add reference documents to library (how-to, evokation template, etc.)
+
+##8. References for Troubleshooting
+1. A helpful site for installing GIT on an AWS instance: http://devoncmather.com/setting-aws-ec2-instance-lamp-git/
+2. A good tutorial on starting humhub install: http://linuxpitstop.com/install-humhub-on-ubuntu-15-04/
+3. Alternative humhub installation notes: https://www.phoenixpeca.xyz/how-to-install-humhub-on-ubuntu-16-04-in-digitalocean/
+4. On an ubuntu server, the PHP version should be 5.5, not the latest (as of 12JUL2017) (...see: https://askubuntu.com/questions/761713/how-can-i-downgrade-from-php-7-to-php-5-6-on-ubuntu-16-04
+5. Additionally, you will have to do the following: sudo update-alternatives --set php /usr/bin/php5.6    (...see: https://stackoverflow.com/questions/42619312/switch-php-versions-on-commandline-ubuntu-16-04)
+6. Notes for setting up GitHub synchronizing on an AWS EC2 instance can be found here: https://stackoverflow.com/questions/7832586/setting-up-git-on-ec2-to-pull-from-github-repo
+7. To fix CURL and SSL certificate errors: https://snippets.webaware.com.au/howto/stop-turning-off-curlopt_ssl_verifypeer-and-fix-your-php-config/
+8. To install CURL for PHP: https://askubuntu.com/questions/9293/how-do-i-install-curl-in-php5
+9. Curl for PHP 5.6 must be installed via  https://stackoverflow.com/questions/38800606/how-to-install-php-curl-in-ubuntu-16-04:  sudo apt-get install php5.6-curl, then sudo service apache2 restart
+10. There may be cases with an error noting “ONLY_FULL_GROUP_BY” that requires disabling; if so, use the second noted solution on the following page: https://stackoverflow.com/questions/23921117/disable-only-full-group-by
