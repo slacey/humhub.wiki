@@ -93,3 +93,5 @@ The Mentors group *MUST* be called `Mentors` for the Evoke modules to properly l
 8. To install CURL for PHP: https://askubuntu.com/questions/9293/how-do-i-install-curl-in-php5
 9. Curl for PHP 5.6 must be installed via  https://stackoverflow.com/questions/38800606/how-to-install-php-curl-in-ubuntu-16-04:  sudo apt-get install php5.6-curl, then sudo service apache2 restart
 10. There may be cases with an error noting “ONLY_FULL_GROUP_BY” that requires disabling; if so, use the second noted solution on the following page: https://stackoverflow.com/questions/23921117/disable-only-full-group-by
+11. If images cannot load, try http://www.php.net/manual/en/image.installation.php to install gd
+12.If updating from GIT and a database table needs to be added, you need a humhub command that needs to be executed to create tables. Basically, you go to protect folder and run php yii migrate/up --includeModuleMigrations=1
